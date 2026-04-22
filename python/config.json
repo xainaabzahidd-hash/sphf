@@ -1,0 +1,31 @@
+{
+  "dataset": {
+    "uuid_col": "uuid"
+  },
+  "levels": [
+    "DISTRICT",
+    "TEHSIL",
+    "UC",
+    "Deh",
+    "Village",
+    "test"
+  ],
+  "defaults": {
+    "min_count": 1,
+    "sample_count": 3
+  },
+  "mask_rules": [],
+  "users": [
+    "Shumail Mehmood",
+    "Rizwan Saleem"
+  ],
+  "default_user": "Shumail Mehmood",
+  "testing_prompt_enabled": true,
+  "appender": {
+    "sort_conditions": [
+      "filename"
+    ],
+    "default_sort_condition": "filename",
+    "sheet_name": "AppendedData"
+  }
+}

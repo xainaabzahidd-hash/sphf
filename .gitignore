@@ -1,0 +1,42 @@
+/vendor/
+/node_modules/
+
+/public/storage
+/storage/*.key
+
+/.env
+/.env.backup
+/.env.production
+
+Homestead.json
+Homestead.yaml
+
+.phpunit.result.cache
+
+# IDE / Editor
+
+/.vscode/
+/.idea/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+/storage/*.key
+/storage/app/public
+
+/storage/framework/*
+!/storage/framework/.gitignore
+
+/storage/logs/*
+!/storage/logs/.gitignore
+
+# Cache
+
+/bootstrap/cache/*.php
+!/bootstrap/cache/.gitignore
+
+*.zip
+*.sql

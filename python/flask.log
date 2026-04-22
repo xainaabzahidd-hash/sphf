@@ -1,0 +1,31 @@
+nohup: ignoring input
+ * Tip: There are .env files present. Install python-dotenv to use them.
+ * Serving Flask app 'app'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://50.6.6.164:5000
+[33mPress CTRL+C to quit[0m
+39.43.253.252 - - [02/Apr/2026 13:11:00] "GET / HTTP/1.1" 200 -
+39.43.253.252 - - [02/Apr/2026 13:11:00] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+39.43.253.252 - - [02/Apr/2026 13:11:00] "[36mGET /static/modal.css HTTP/1.1[0m" 304 -
+39.43.253.252 - - [02/Apr/2026 13:11:01] "[36mGET /static/app.js HTTP/1.1[0m" 304 -
+39.43.253.252 - - [02/Apr/2026 13:11:01] "GET /api/config HTTP/1.1" 200 -
+39.43.253.252 - - [02/Apr/2026 13:11:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+39.43.253.252 - - [02/Apr/2026 13:11:01] "GET /api/profiles HTTP/1.1" 200 -
+39.43.253.252 - - [02/Apr/2026 13:11:02] "GET /api/dataset_info HTTP/1.1" 200 -
+39.43.253.252 - - [02/Apr/2026 13:11:02] "POST /api/options HTTP/1.1" 200 -
+80.82.70.133 - - [02/Apr/2026 13:50:22] "GET / HTTP/1.0" 200 -
+94.102.49.155 - - [02/Apr/2026 13:57:30] code 400, message Bad request version ('À\x13À')
+94.102.49.155 - - [02/Apr/2026 13:57:30] "[31m[1m\x16\x03\x01\x05¨\x01\x00\x05¤\x03\x03\x18°V\x1eë*÷°ªºNæªò\x9eÆ\x0d¢-\x0cY¨\x04R»0Éß\x93\x87±t \x81^'ÔD\x13ñ\x02q_¸â4,%ÁrZ\x80ÛÁÆÂ/\x1c?+\x09\x9fÑ\x82%\x00\x1aÀ+À/À,À0Ì©Ì¨À\x09À\x13À[0m" 400 -
+94.102.49.155 - - [02/Apr/2026 13:57:30] "[33mGET /v2/_catalog HTTP/1.1[0m" 404 -
+80.82.77.202 - - [02/Apr/2026 13:57:59] code 400, message Bad request version ('À\x13À')
+80.82.77.202 - - [02/Apr/2026 13:57:59] "[31m[1m\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03\x06×<Ôú «\x8a]\x9cg×ØÈ\x18pLÇÁ \x9aE¡¯¶<}×\x93\x1dYc zGA\x94\x03\x0d\x8bÓû\x99\x10R!Xq|zÎ\x8eüÂÅÞ,kvÒðàï\x0ce\x00&À+À/À,À0Ì©Ì¨À\x09À\x13À[0m" 400 -
+80.82.77.202 - - [02/Apr/2026 13:57:59] "[33mGET /aaa9 HTTP/1.1[0m" 404 -
+80.82.77.202 - - [02/Apr/2026 13:58:00] code 400, message Bad request version ('À\x13À')
+80.82.77.202 - - [02/Apr/2026 13:58:00] "[31m[1m\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03l¯\x0c\x85\x0c'xc\x08\x05J\x0cÉ{+XSÂB¤\x05tä\x8a4\x87¥\x1a\x86\x80Ûö ¼P½ýzt\x86g(J\x13À\x10P\x1cÁºf\x13 DIA\x8d®]çröO ³\x00&À+À/À,À0Ì©Ì¨À\x09À\x13À[0m" 400 -
+80.82.77.202 - - [02/Apr/2026 13:58:00] "[33mGET /aab9 HTTP/1.1[0m" 404 -
+94.102.49.155 - - [02/Apr/2026 13:58:12] code 400, message Bad request syntax ('\x16\x03\x01\x05¨\x01\x00\x05¤\x03\x03º\x9c2\x96ÆX5\x10½a\xad')
+94.102.49.155 - - [02/Apr/2026 13:58:12] "[31m[1m\x16\x03\x01\x05¨\x01\x00\x05¤\x03\x03º\x9c2\x96ÆX5\x10½a­[0m" 400 -
+94.102.49.155 - - [02/Apr/2026 13:58:12] "[33mGET /v2/_catalog HTTP/1.1[0m" 404 -

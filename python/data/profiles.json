@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "Jamshoro": {
+      "depth_levels": [
+        "DISTRICT"
+      ],
+      "selected": {
+        "DISTRICT": [
+          "Dadu"
+        ]
+      },
+      "min_count": 50,
+      "sample_count": 50,
+      "quota": {
+        "Dadu": 50
+      },
+      "added_by": "Shumail Mehmood"
+    },
+    "Dadu": {
+      "depth_levels": [
+        "DISTRICT",
+        "TEHSIL"
+      ],
+      "selected": {
+        "DISTRICT": [
+          "Dadu"
+        ],
+        "TEHSIL": [
+          "Dadu||Khairpur Nathan Shah"
+        ]
+      },
+      "min_count": 1,
+      "sample_count": 1,
+      "quota": {
+        "Dadu||Khairpur Nathan Shah": 1
+      },
+      "added_by": "Shumail Mehmood"
+    }
+  }
+}
